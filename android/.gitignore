@@ -1,0 +1,25 @@
+﻿# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+gradle.properties.local
+
+# Kotlin / NDK
+.kotlin/
+.cxx/
+
+# プラグイン自動生成（flutter pub get で再生成）
+GeneratedPluginRegistrant.java
+
+# リリース署名（絶対にコミットしない）
+key.properties
+**/*.keystore
+**/*.jks
+
+# JVM ヒープダンプ（ビルド失敗時に巨大ファイルができる）
+*.hprof
+java_pid*
+
+# Gradle Wrapper の jar は Flutter 標準どおり除外（初回ビルドで取得）
+gradle-wrapper.jar

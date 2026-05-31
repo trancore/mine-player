@@ -1,0 +1,7 @@
+﻿# ビルドが「Incorrect Java version」で失敗する場合、
+# このファイルを gradle.properties.local にコピーし、
+# 利用する JDK のパスを 1 つに揃えてください。
+#
+# org.gradle.java.home=/Applications/Android Studio.app/Contents/jbr/Contents/Home
+# org.gradle.java.home=/Users/yourname/Library/Java/JavaVirtualMachines/openjdk-21/Contents/Home
+# org.gradle.java.home=/Library/Java/JavaVirtualMachines/microsoft-17.jdk/Contents/Home

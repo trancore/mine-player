@@ -1,0 +1,79 @@
+﻿# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# Cursor (ローカル設定のみ。共有したいルールは .cursor/rules 等で別管理)
+.cursor/
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Secrets / 環境依存（コミットしない）
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.p12
+
+# Firebase / Google Services（導入時）
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+
+# 配布用バイナリ（build/ 外に出力した場合）
+*.apk
+*.aab
+*.ipa
+
+# Flutter / Dart / Pub
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/doc/api/
+
+# Symbolication / obfuscation
+app.*.symbols
+app.*.map.json
+
+# 個人向け DevTools 設定（任意）
+devtools_options.yaml
+
+# テスト・解析のキャッシュ
+.test_coverage.dart
+
+# Android Studio が出力する APK 等（ルート build/ とは別）
+/android/app/debug
+/android/app/profile
+/android/app/release
